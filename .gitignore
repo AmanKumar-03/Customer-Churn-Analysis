@@ -1,0 +1,42 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Environment variables and secrets
+.env
+.env.*
+.streamlit/secrets.toml
+
+# IDE settings
+.vscode/
+.idea/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# Customer data - do not publish
+data/raw/*.csv
+data/processed/*.csv
+
+# Individual prediction exports
+reports/model_evaluation/*predictions*.csv
+
+# Individual test prediction exports
+reports/rf_test/*predictions*.csv
+
+# Nested individual prediction exports
+reports/model_evaluation/**/*predictions*.csv

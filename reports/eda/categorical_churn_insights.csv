@@ -1,0 +1,42 @@
+Feature,Category,Churn_Rate_Percent
+gender,Female,26.92
+gender,Male,26.16
+Partner,No,32.96
+Partner,Yes,19.66
+Dependents,No,31.28
+Dependents,Yes,15.45
+PhoneService,Yes,26.71
+PhoneService,No,24.93
+MultipleLines,Yes,28.61
+MultipleLines,No,25.04
+MultipleLines,No phone service,24.93
+InternetService,Fiber optic,41.89
+InternetService,DSL,18.96
+InternetService,No,7.4
+OnlineSecurity,No,41.77
+OnlineSecurity,Yes,14.61
+OnlineSecurity,No internet service,7.4
+OnlineBackup,No,39.93
+OnlineBackup,Yes,21.53
+OnlineBackup,No internet service,7.4
+DeviceProtection,No,39.13
+DeviceProtection,Yes,22.5
+DeviceProtection,No internet service,7.4
+TechSupport,No,41.64
+TechSupport,Yes,15.17
+TechSupport,No internet service,7.4
+StreamingTV,No,33.52
+StreamingTV,Yes,30.07
+StreamingTV,No internet service,7.4
+StreamingMovies,No,33.68
+StreamingMovies,Yes,29.94
+StreamingMovies,No internet service,7.4
+Contract,Month-to-month,42.71
+Contract,One year,11.27
+Contract,Two year,2.83
+PaperlessBilling,Yes,33.57
+PaperlessBilling,No,16.33
+PaymentMethod,Electronic check,45.29
+PaymentMethod,Mailed check,19.11
+PaymentMethod,Bank transfer (automatic),16.71
+PaymentMethod,Credit card (automatic),15.24
